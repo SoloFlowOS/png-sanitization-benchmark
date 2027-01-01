@@ -1,0 +1,14 @@
+{
+  "name": "png-sanitization-benchmark",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=22.18" },
+  "scripts": {
+    "fixtures": "node scripts/generate-fixtures.mjs",
+    "benchmark": "npm run fixtures && node scripts/run-benchmark.mjs",
+    "test": "node --test tests/benchmark.test.mjs"
+  },
+  "dependencies": { "pngjs": "7.0.0" }
+}

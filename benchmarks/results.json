@@ -1,0 +1,1028 @@
+[
+  {
+    "fixture": "01-comfyui-workflow.png",
+    "mode": "pure-rgba",
+    "removedBytes": 922,
+    "input": {
+      "types": [
+        "IHDR",
+        "tEXt",
+        "tEXt",
+        "pHYs",
+        "tIME",
+        "iTXt",
+        "IDAT",
+        "IEND"
+      ],
+      "chunks": [
+        {
+          "type": "IHDR",
+          "bytes": 25,
+          "crcPassed": true
+        },
+        {
+          "type": "tEXt",
+          "bytes": 221,
+          "crcPassed": true
+        },
+        {
+          "type": "tEXt",
+          "bytes": 615,
+          "crcPassed": true
+        },
+        {
+          "type": "pHYs",
+          "bytes": 21,
+          "crcPassed": true
+        },
+        {
+          "type": "tIME",
+          "bytes": 19,
+          "crcPassed": true
+        },
+        {
+          "type": "iTXt",
+          "bytes": 46,
+          "crcPassed": true
+        },
+        {
+          "type": "IDAT",
+          "bytes": 118626,
+          "crcPassed": true
+        },
+        {
+          "type": "IEND",
+          "bytes": 12,
+          "crcPassed": true
+        }
+      ],
+      "ancillaryBytes": 922,
+      "bytes": 119593,
+      "crcPassed": true
+    },
+    "output": {
+      "types": [
+        "IHDR",
+        "IDAT",
+        "IEND"
+      ],
+      "chunks": [
+        {
+          "type": "IHDR",
+          "bytes": 25,
+          "crcPassed": true
+        },
+        {
+          "type": "IDAT",
+          "bytes": 123767,
+          "crcPassed": true
+        },
+        {
+          "type": "IEND",
+          "bytes": 12,
+          "crcPassed": true
+        }
+      ],
+      "ancillaryBytes": 0,
+      "bytes": 123812,
+      "crcPassed": true
+    },
+    "strictAllowListPassed": true,
+    "guardPassed": true,
+    "passed": true,
+    "width": 256,
+    "height": 256,
+    "psnrDb": null,
+    "lumaSsim": 1,
+    "maxChannelDelta": 0,
+    "alphaChangedPixels": 0
+  },
+  {
+    "fixture": "01-comfyui-workflow.png",
+    "mode": "rgb-only",
+    "removedBytes": 922,
+    "input": {
+      "types": [
+        "IHDR",
+        "tEXt",
+        "tEXt",
+        "pHYs",
+        "tIME",
+        "iTXt",
+        "IDAT",
+        "IEND"
+      ],
+      "chunks": [
+        {
+          "type": "IHDR",
+          "bytes": 25,
+          "crcPassed": true
+        },
+        {
+          "type": "tEXt",
+          "bytes": 221,
+          "crcPassed": true
+        },
+        {
+          "type": "tEXt",
+          "bytes": 615,
+          "crcPassed": true
+        },
+        {
+          "type": "pHYs",
+          "bytes": 21,
+          "crcPassed": true
+        },
+        {
+          "type": "tIME",
+          "bytes": 19,
+          "crcPassed": true
+        },
+        {
+          "type": "iTXt",
+          "bytes": 46,
+          "crcPassed": true
+        },
+        {
+          "type": "IDAT",
+          "bytes": 118626,
+          "crcPassed": true
+        },
+        {
+          "type": "IEND",
+          "bytes": 12,
+          "crcPassed": true
+        }
+      ],
+      "ancillaryBytes": 922,
+      "bytes": 119593,
+      "crcPassed": true
+    },
+    "output": {
+      "types": [
+        "IHDR",
+        "IDAT",
+        "IEND"
+      ],
+      "chunks": [
+        {
+          "type": "IHDR",
+          "bytes": 25,
+          "crcPassed": true
+        },
+        {
+          "type": "IDAT",
+          "bytes": 118626,
+          "crcPassed": true
+        },
+        {
+          "type": "IEND",
+          "bytes": 12,
+          "crcPassed": true
+        }
+      ],
+      "ancillaryBytes": 0,
+      "bytes": 118671,
+      "crcPassed": true
+    },
+    "strictAllowListPassed": true,
+    "guardPassed": true,
+    "passed": true,
+    "width": 256,
+    "height": 256,
+    "psnrDb": null,
+    "lumaSsim": 1,
+    "maxChannelDelta": 0,
+    "alphaChangedPixels": 0
+  },
+  {
+    "fixture": "01-comfyui-workflow.png",
+    "mode": "general",
+    "methodEn": "Local chroma correction",
+    "fallbackToOriginal": false,
+    "reduced": false,
+    "removedBytes": 922,
+    "input": {
+      "types": [
+        "IHDR",
+        "tEXt",
+        "tEXt",
+        "pHYs",
+        "tIME",
+        "iTXt",
+        "IDAT",
+        "IEND"
+      ],
+      "chunks": [
+        {
+          "type": "IHDR",
+          "bytes": 25,
+          "crcPassed": true
+        },
+        {
+          "type": "tEXt",
+          "bytes": 221,
+          "crcPassed": true
+        },
+        {
+          "type": "tEXt",
+          "bytes": 615,
+          "crcPassed": true
+        },
+        {
+          "type": "pHYs",
+          "bytes": 21,
+          "crcPassed": true
+        },
+        {
+          "type": "tIME",
+          "bytes": 19,
+          "crcPassed": true
+        },
+        {
+          "type": "iTXt",
+          "bytes": 46,
+          "crcPassed": true
+        },
+        {
+          "type": "IDAT",
+          "bytes": 118626,
+          "crcPassed": true
+        },
+        {
+          "type": "IEND",
+          "bytes": 12,
+          "crcPassed": true
+        }
+      ],
+      "ancillaryBytes": 922,
+      "bytes": 119593,
+      "crcPassed": true
+    },
+    "output": {
+      "types": [
+        "IHDR",
+        "IDAT",
+        "IEND"
+      ],
+      "chunks": [
+        {
+          "type": "IHDR",
+          "bytes": 25,
+          "crcPassed": true
+        },
+        {
+          "type": "IDAT",
+          "bytes": 149082,
+          "crcPassed": true
+        },
+        {
+          "type": "IEND",
+          "bytes": 12,
+          "crcPassed": true
+        }
+      ],
+      "ancillaryBytes": 0,
+      "bytes": 149127,
+      "crcPassed": true
+    },
+    "strictAllowListPassed": true,
+    "guardPassed": true,
+    "passed": true,
+    "width": 256,
+    "height": 256,
+    "psnrDb": 51.14198722959833,
+    "lumaSsim": 0.9966425438783476,
+    "maxChannelDelta": 1,
+    "alphaChangedPixels": 0
+  },
+  {
+    "fixture": "02-c2pa-exif-icc.png",
+    "mode": "pure-rgba",
+    "removedBytes": 630,
+    "input": {
+      "types": [
+        "IHDR",
+        "iCCP",
+        "caBX",
+        "eXIf",
+        "iTXt",
+        "IDAT",
+        "IEND"
+      ],
+      "chunks": [
+        {
+          "type": "IHDR",
+          "bytes": 25,
+          "crcPassed": true
+        },
+        {
+          "type": "iCCP",
+          "bytes": 244,
+          "crcPassed": true
+        },
+        {
+          "type": "caBX",
+          "bytes": 34,
+          "crcPassed": true
+        },
+        {
+          "type": "eXIf",
+          "bytes": 164,
+          "crcPassed": true
+        },
+        {
+          "type": "iTXt",
+          "bytes": 188,
+          "crcPassed": true
+        },
+        {
+          "type": "IDAT",
+          "bytes": 118626,
+          "crcPassed": true
+        },
+        {
+          "type": "IEND",
+          "bytes": 12,
+          "crcPassed": true
+        }
+      ],
+      "ancillaryBytes": 630,
+      "bytes": 119301,
+      "crcPassed": true
+    },
+    "output": {
+      "types": [
+        "IHDR",
+        "IDAT",
+        "IEND"
+      ],
+      "chunks": [
+        {
+          "type": "IHDR",
+          "bytes": 25,
+          "crcPassed": true
+        },
+        {
+          "type": "IDAT",
+          "bytes": 123767,
+          "crcPassed": true
+        },
+        {
+          "type": "IEND",
+          "bytes": 12,
+          "crcPassed": true
+        }
+      ],
+      "ancillaryBytes": 0,
+      "bytes": 123812,
+      "crcPassed": true
+    },
+    "strictAllowListPassed": true,
+    "guardPassed": true,
+    "passed": true,
+    "width": 256,
+    "height": 256,
+    "psnrDb": null,
+    "lumaSsim": 1,
+    "maxChannelDelta": 0,
+    "alphaChangedPixels": 0
+  },
+  {
+    "fixture": "02-c2pa-exif-icc.png",
+    "mode": "rgb-only",
+    "removedBytes": 630,
+    "input": {
+      "types": [
+        "IHDR",
+        "iCCP",
+        "caBX",
+        "eXIf",
+        "iTXt",
+        "IDAT",
+        "IEND"
+      ],
+      "chunks": [
+        {
+          "type": "IHDR",
+          "bytes": 25,
+          "crcPassed": true
+        },
+        {
+          "type": "iCCP",
+          "bytes": 244,
+          "crcPassed": true
+        },
+        {
+          "type": "caBX",
+          "bytes": 34,
+          "crcPassed": true
+        },
+        {
+          "type": "eXIf",
+          "bytes": 164,
+          "crcPassed": true
+        },
+        {
+          "type": "iTXt",
+          "bytes": 188,
+          "crcPassed": true
+        },
+        {
+          "type": "IDAT",
+          "bytes": 118626,
+          "crcPassed": true
+        },
+        {
+          "type": "IEND",
+          "bytes": 12,
+          "crcPassed": true
+        }
+      ],
+      "ancillaryBytes": 630,
+      "bytes": 119301,
+      "crcPassed": true
+    },
+    "output": {
+      "types": [
+        "IHDR",
+        "IDAT",
+        "IEND"
+      ],
+      "chunks": [
+        {
+          "type": "IHDR",
+          "bytes": 25,
+          "crcPassed": true
+        },
+        {
+          "type": "IDAT",
+          "bytes": 118626,
+          "crcPassed": true
+        },
+        {
+          "type": "IEND",
+          "bytes": 12,
+          "crcPassed": true
+        }
+      ],
+      "ancillaryBytes": 0,
+      "bytes": 118671,
+      "crcPassed": true
+    },
+    "strictAllowListPassed": true,
+    "guardPassed": true,
+    "passed": true,
+    "width": 256,
+    "height": 256,
+    "psnrDb": null,
+    "lumaSsim": 1,
+    "maxChannelDelta": 0,
+    "alphaChangedPixels": 0
+  },
+  {
+    "fixture": "02-c2pa-exif-icc.png",
+    "mode": "general",
+    "methodEn": "Local chroma correction",
+    "fallbackToOriginal": false,
+    "reduced": false,
+    "removedBytes": 630,
+    "input": {
+      "types": [
+        "IHDR",
+        "iCCP",
+        "caBX",
+        "eXIf",
+        "iTXt",
+        "IDAT",
+        "IEND"
+      ],
+      "chunks": [
+        {
+          "type": "IHDR",
+          "bytes": 25,
+          "crcPassed": true
+        },
+        {
+          "type": "iCCP",
+          "bytes": 244,
+          "crcPassed": true
+        },
+        {
+          "type": "caBX",
+          "bytes": 34,
+          "crcPassed": true
+        },
+        {
+          "type": "eXIf",
+          "bytes": 164,
+          "crcPassed": true
+        },
+        {
+          "type": "iTXt",
+          "bytes": 188,
+          "crcPassed": true
+        },
+        {
+          "type": "IDAT",
+          "bytes": 118626,
+          "crcPassed": true
+        },
+        {
+          "type": "IEND",
+          "bytes": 12,
+          "crcPassed": true
+        }
+      ],
+      "ancillaryBytes": 630,
+      "bytes": 119301,
+      "crcPassed": true
+    },
+    "output": {
+      "types": [
+        "IHDR",
+        "IDAT",
+        "IEND"
+      ],
+      "chunks": [
+        {
+          "type": "IHDR",
+          "bytes": 25,
+          "crcPassed": true
+        },
+        {
+          "type": "IDAT",
+          "bytes": 149082,
+          "crcPassed": true
+        },
+        {
+          "type": "IEND",
+          "bytes": 12,
+          "crcPassed": true
+        }
+      ],
+      "ancillaryBytes": 0,
+      "bytes": 149127,
+      "crcPassed": true
+    },
+    "strictAllowListPassed": true,
+    "guardPassed": true,
+    "passed": true,
+    "width": 256,
+    "height": 256,
+    "psnrDb": 51.14198722959833,
+    "lumaSsim": 0.9966425438783476,
+    "maxChannelDelta": 1,
+    "alphaChangedPixels": 0
+  },
+  {
+    "fixture": "03-lsb-chroma-classic.png",
+    "mode": "pure-rgba",
+    "removedBytes": 64,
+    "input": {
+      "types": [
+        "IHDR",
+        "tEXt",
+        "IDAT",
+        "IEND"
+      ],
+      "chunks": [
+        {
+          "type": "IHDR",
+          "bytes": 25,
+          "crcPassed": true
+        },
+        {
+          "type": "tEXt",
+          "bytes": 64,
+          "crcPassed": true
+        },
+        {
+          "type": "IDAT",
+          "bytes": 166205,
+          "crcPassed": true
+        },
+        {
+          "type": "IEND",
+          "bytes": 12,
+          "crcPassed": true
+        }
+      ],
+      "ancillaryBytes": 64,
+      "bytes": 166314,
+      "crcPassed": true
+    },
+    "output": {
+      "types": [
+        "IHDR",
+        "IDAT",
+        "IEND"
+      ],
+      "chunks": [
+        {
+          "type": "IHDR",
+          "bytes": 25,
+          "crcPassed": true
+        },
+        {
+          "type": "IDAT",
+          "bytes": 157642,
+          "crcPassed": true
+        },
+        {
+          "type": "IEND",
+          "bytes": 12,
+          "crcPassed": true
+        }
+      ],
+      "ancillaryBytes": 0,
+      "bytes": 157687,
+      "crcPassed": true
+    },
+    "strictAllowListPassed": true,
+    "guardPassed": true,
+    "passed": true,
+    "width": 256,
+    "height": 256,
+    "psnrDb": null,
+    "lumaSsim": 1,
+    "maxChannelDelta": 0,
+    "alphaChangedPixels": 0
+  },
+  {
+    "fixture": "03-lsb-chroma-classic.png",
+    "mode": "rgb-only",
+    "removedBytes": 64,
+    "input": {
+      "types": [
+        "IHDR",
+        "tEXt",
+        "IDAT",
+        "IEND"
+      ],
+      "chunks": [
+        {
+          "type": "IHDR",
+          "bytes": 25,
+          "crcPassed": true
+        },
+        {
+          "type": "tEXt",
+          "bytes": 64,
+          "crcPassed": true
+        },
+        {
+          "type": "IDAT",
+          "bytes": 166205,
+          "crcPassed": true
+        },
+        {
+          "type": "IEND",
+          "bytes": 12,
+          "crcPassed": true
+        }
+      ],
+      "ancillaryBytes": 64,
+      "bytes": 166314,
+      "crcPassed": true
+    },
+    "output": {
+      "types": [
+        "IHDR",
+        "IDAT",
+        "IEND"
+      ],
+      "chunks": [
+        {
+          "type": "IHDR",
+          "bytes": 25,
+          "crcPassed": true
+        },
+        {
+          "type": "IDAT",
+          "bytes": 166205,
+          "crcPassed": true
+        },
+        {
+          "type": "IEND",
+          "bytes": 12,
+          "crcPassed": true
+        }
+      ],
+      "ancillaryBytes": 0,
+      "bytes": 166250,
+      "crcPassed": true
+    },
+    "strictAllowListPassed": true,
+    "guardPassed": true,
+    "passed": true,
+    "width": 256,
+    "height": 256,
+    "psnrDb": null,
+    "lumaSsim": 1,
+    "maxChannelDelta": 0,
+    "alphaChangedPixels": 0
+  },
+  {
+    "fixture": "03-lsb-chroma-classic.png",
+    "mode": "general",
+    "methodEn": "Local chroma correction",
+    "fallbackToOriginal": false,
+    "reduced": false,
+    "removedBytes": 64,
+    "input": {
+      "types": [
+        "IHDR",
+        "tEXt",
+        "IDAT",
+        "IEND"
+      ],
+      "chunks": [
+        {
+          "type": "IHDR",
+          "bytes": 25,
+          "crcPassed": true
+        },
+        {
+          "type": "tEXt",
+          "bytes": 64,
+          "crcPassed": true
+        },
+        {
+          "type": "IDAT",
+          "bytes": 166205,
+          "crcPassed": true
+        },
+        {
+          "type": "IEND",
+          "bytes": 12,
+          "crcPassed": true
+        }
+      ],
+      "ancillaryBytes": 64,
+      "bytes": 166314,
+      "crcPassed": true
+    },
+    "output": {
+      "types": [
+        "IHDR",
+        "IDAT",
+        "IEND"
+      ],
+      "chunks": [
+        {
+          "type": "IHDR",
+          "bytes": 25,
+          "crcPassed": true
+        },
+        {
+          "type": "IDAT",
+          "bytes": 156945,
+          "crcPassed": true
+        },
+        {
+          "type": "IEND",
+          "bytes": 12,
+          "crcPassed": true
+        }
+      ],
+      "ancillaryBytes": 0,
+      "bytes": 156990,
+      "crcPassed": true
+    },
+    "strictAllowListPassed": true,
+    "guardPassed": true,
+    "passed": true,
+    "width": 256,
+    "height": 256,
+    "psnrDb": 45.41670077146382,
+    "lumaSsim": 0.9970431388363216,
+    "maxChannelDelta": 5,
+    "alphaChangedPixels": 0
+  },
+  {
+    "fixture": "04-alpha-transparent.png",
+    "mode": "pure-rgba",
+    "removedBytes": 51,
+    "input": {
+      "types": [
+        "IHDR",
+        "tEXt",
+        "IDAT",
+        "IEND"
+      ],
+      "chunks": [
+        {
+          "type": "IHDR",
+          "bytes": 25,
+          "crcPassed": true
+        },
+        {
+          "type": "tEXt",
+          "bytes": 51,
+          "crcPassed": true
+        },
+        {
+          "type": "IDAT",
+          "bytes": 194873,
+          "crcPassed": true
+        },
+        {
+          "type": "IEND",
+          "bytes": 12,
+          "crcPassed": true
+        }
+      ],
+      "ancillaryBytes": 51,
+      "bytes": 194969,
+      "crcPassed": true
+    },
+    "output": {
+      "types": [
+        "IHDR",
+        "IDAT",
+        "IEND"
+      ],
+      "chunks": [
+        {
+          "type": "IHDR",
+          "bytes": 25,
+          "crcPassed": true
+        },
+        {
+          "type": "IDAT",
+          "bytes": 194873,
+          "crcPassed": true
+        },
+        {
+          "type": "IEND",
+          "bytes": 12,
+          "crcPassed": true
+        }
+      ],
+      "ancillaryBytes": 0,
+      "bytes": 194918,
+      "crcPassed": true
+    },
+    "strictAllowListPassed": true,
+    "guardPassed": true,
+    "passed": true,
+    "width": 256,
+    "height": 256,
+    "psnrDb": null,
+    "lumaSsim": 1,
+    "maxChannelDelta": 0,
+    "alphaChangedPixels": 0
+  },
+  {
+    "fixture": "04-alpha-transparent.png",
+    "mode": "rgb-only",
+    "removedBytes": 51,
+    "input": {
+      "types": [
+        "IHDR",
+        "tEXt",
+        "IDAT",
+        "IEND"
+      ],
+      "chunks": [
+        {
+          "type": "IHDR",
+          "bytes": 25,
+          "crcPassed": true
+        },
+        {
+          "type": "tEXt",
+          "bytes": 51,
+          "crcPassed": true
+        },
+        {
+          "type": "IDAT",
+          "bytes": 194873,
+          "crcPassed": true
+        },
+        {
+          "type": "IEND",
+          "bytes": 12,
+          "crcPassed": true
+        }
+      ],
+      "ancillaryBytes": 51,
+      "bytes": 194969,
+      "crcPassed": true
+    },
+    "output": {
+      "types": [
+        "IHDR",
+        "IDAT",
+        "IEND"
+      ],
+      "chunks": [
+        {
+          "type": "IHDR",
+          "bytes": 25,
+          "crcPassed": true
+        },
+        {
+          "type": "IDAT",
+          "bytes": 118626,
+          "crcPassed": true
+        },
+        {
+          "type": "IEND",
+          "bytes": 12,
+          "crcPassed": true
+        }
+      ],
+      "ancillaryBytes": 0,
+      "bytes": 118671,
+      "crcPassed": true
+    },
+    "strictAllowListPassed": true,
+    "guardPassed": true,
+    "passed": true,
+    "width": 256,
+    "height": 256,
+    "psnrDb": null,
+    "lumaSsim": 1,
+    "maxChannelDelta": 0,
+    "alphaChangedPixels": 65280
+  },
+  {
+    "fixture": "04-alpha-transparent.png",
+    "mode": "general",
+    "methodEn": "Local chroma correction",
+    "fallbackToOriginal": false,
+    "reduced": false,
+    "removedBytes": 51,
+    "input": {
+      "types": [
+        "IHDR",
+        "tEXt",
+        "IDAT",
+        "IEND"
+      ],
+      "chunks": [
+        {
+          "type": "IHDR",
+          "bytes": 25,
+          "crcPassed": true
+        },
+        {
+          "type": "tEXt",
+          "bytes": 51,
+          "crcPassed": true
+        },
+        {
+          "type": "IDAT",
+          "bytes": 194873,
+          "crcPassed": true
+        },
+        {
+          "type": "IEND",
+          "bytes": 12,
+          "crcPassed": true
+        }
+      ],
+      "ancillaryBytes": 51,
+      "bytes": 194969,
+      "crcPassed": true
+    },
+    "output": {
+      "types": [
+        "IHDR",
+        "IDAT",
+        "IEND"
+      ],
+      "chunks": [
+        {
+          "type": "IHDR",
+          "bytes": 25,
+          "crcPassed": true
+        },
+        {
+          "type": "IDAT",
+          "bytes": 218663,
+          "crcPassed": true
+        },
+        {
+          "type": "IEND",
+          "bytes": 12,
+          "crcPassed": true
+        }
+      ],
+      "ancillaryBytes": 0,
+      "bytes": 218708,
+      "crcPassed": true
+    },
+    "strictAllowListPassed": true,
+    "guardPassed": true,
+    "passed": true,
+    "width": 256,
+    "height": 256,
+    "psnrDb": 51.240304716564765,
+    "lumaSsim": 0.9966987257635658,
+    "maxChannelDelta": 1,
+    "alphaChangedPixels": 0
+  }
+]
